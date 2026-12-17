@@ -1,6 +1,6 @@
 ! ============================================================
 ! Title: GREEN LIST
-! Generated on: 2026-12-17 14:58
+! Generated on: 2026-12-17 20:25
 ! Homepage: https://github.com/piercingtheveil/CoalescedFilterlist
 ! ============================================================
 
@@ -1529508,6 +1529508,7 @@ x.com##+js(no-xhr-if, method:/POST/i timeline.json)
 x.com##+js(no-fetch-if, method:/POST/i timeline.json)
 x.com##+js(proxy-apply-config, {"skipToString":true})
 x.com##+js(no-xhr-if, viewer_context.json)
+x.com##+js(no-fetch-if, viewer_context.json)
 ||x.com/i/api/1.1/graphql/viewer_context.json$ping
 ! https://github.com/uBlockOrigin/uAssets/issues/12635#issuecomment-4982050273
 telegraph.co.uk##.onward-journey
@@ -1533236,12 +1533237,12 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ! ERROR: Failed to fetch https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/domains/native.xiaomi.txt: 403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/domains/native.xiaomi.txt
 
 ! Source: https://small.oisd.nl
-! Version: 202612170807
+! Version: 202612171806
 ! Title: oisd small
 ! Description: Block. Don't break.
 ! Syntax: Adblock Plus Filter List
-! Entries: 69343
-! Last modified: 2026-12-17T08:07:22+0000
+! Entries: 69340
+! Last modified: 2026-12-17T18:06:16+0000
 ! Expires: 1 hours
 ! License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ! Maintainer: Stephan van Ruth
@@ -1541067,8 +1541068,8 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 [Adblock Plus 2.0]
 ! Title: EasyList
 ! Expires: 6 days (update frequency)
-! Last modified: Thu, 17 Dec 2026 10:34:52 +0000
-! Diff-Path: ../patches/2026.12.17.852.patch#easylist
+! Last modified: Thu, 17 Dec 2026 18:04:06 +0000
+! Diff-Path: ../patches/2026.12.17.1152.patch#easylist
 ! Diff-Expires: 317 minutes
 ! *** easylist:template_header.txt ***
 ! Please report any unblocked adverts or problems
@@ -1555260,7 +1555261,6 @@ _800x80_
 ##[data-ad-module]
 ##[data-ad-name]
 ##[data-ad-width]
-##[data-asg-ins]
 ##[data-block-type="ad"]
 ##[data-cl-spot-id]
 ##[data-css-class="dfp-inarticle"]
@@ -1556476,6 +1556476,7 @@ browsershots.org#@#.advert_area
 !---------------------------Third-party advertisers---------------------------!
 ! *** easylist:easylist/easylist_adservers.txt ***
 ||12090cd892.com^
+||1zhwpz68ccj211mgmyrc2fm2rty.cfd^
 ||25k34jwo5fpc6mw5731.rest^
 ||3696a16444.com^
 ||3blu8ju2n653hz4uh3u.rest^
@@ -1556497,43 +1556498,70 @@ browsershots.org#@#.advert_area
 ||adspyglass.semuadisini.xyz^
 ||alanyldecamp.com^
 ||alitems.com^
+||anarchocavebefog.cyou^
 ||angelesfoldingpatsy.com^
 ||anopportunitytost.info^
+||asaleamusias.cfd^
+||asaronbelight.qpon^
 ||atheneeresoap.cfd^
+||axedzshaehrkv.space^
+||azotiteunugly.rest^
 ||azzncoswof.com^
 ||b4vpt68r8pzk3rhvvix7z.rest^
 ||bbnomt3jm8rx9i.rest^
+||bbqiokgopvmcl.website^
 ||bcrjjljn52k4jxhfjn8u.rest^
+||beclosepatonce.com^
 ||belledemodins.shop^
+||bffyiqmkxntuq.website^
 ||blushestrap.rest^
 ||bm4hkptzkn3kjn5uppr1rwmeg9jkvv3.rest^
 ||boredomgonged.com^
 ||bridgetrack.com^
 ||buyeasy.by^
+||cbnmmlozszzov.site^
 ||cc-dt.com^
+||cepurmcevzy.com^
 ||cgebxqfxgsjew.space^
+||ckrmneylwxfbb.site^
 ||claim-reward.vidox.net^
 ||clprr.com^
+||clvrnlsxiazkp.site^
+||cmsylckffzexm.website^
 ||corveannuent.com^
 ||cqz2lftreho259mo3fttmtippy41xv4hzv.rest^
+||cuqirphyxcgjl.site^
 ||daleelerah.info
+||dancereyas.cyou^
 ||dea21aeefc.com^
 ||demand.supply^$script
 ||dismantlepenantiterrorist.com^
 ||djaajenbtcjga.online^
+||dkwpqvxni.com^
 ||dl-rms.com^
 ||dlkhzuixjbbgw.site^
+||dragscag.cyou^
 ||ds4i8a.com^
 ||dstha9.com^
+||dtdnwtmcjyadm.website^
+||dvsbfzhxfiquh.online^
 ||e86ee537fe.com^
 ||egjvff25llz928.rest^
+||ekgokdwzhuehk.website^
 ||elegiseaftaba.com^
 ||emwm88c5uoimi4j6mmbw3k8.rest^
+||enfezacngfvzh.space^
+||enoykugktzqze.website^
 ||entryhingers.click^
+||eprqshewixlar.space^
+||falsiemoraviddakoit.cyou^
 ||fcv4gntntz9j9i2529pzmv3fqo8e.rest^
 ||fl.corniercuffed.qpon^
+||fqyfwkirtwumy.space^
 ||frkyhxyvwrnrl.website^
 ||fto94l91vh9g5ucxl6y1.rest^
+||funfestancone.cyou^
+||fvbzsfqbedojy.online^
 ||gadjsprwxhuqz.site^
 ||gannett.gcion.com^
 ||gathersguidon.qpon^
@@ -1556541,15 +1556569,21 @@ browsershots.org#@#.advert_area
 ||get-me-wow.
 ||gfobrtfibwfaz.space^
 ||glummerbeamful.cfd^
+||gnxsyyzbgftzq.online^
+||gqiaeuulwmkxu.website^
 ||grdbzgrcdcdvq.space^
+||gtugutqpuokr.in^
 ||gusvoxyroosho.site^
 ||gw.foodymange.com^
 ||gxl51cyzrzm99p1lx7om1pzvknt.rest^
 ||h4mxqjpoph2q8fg.rest^
 ||h76hvyk7zr531h9.rest^
+||hastilezeros.com^
 ||herft8xiemep1en8pi7fk86v.rest^
+||hiomddfvawmcl.space^
 ||hlmzybqylirgp.site^
 ||hntvxxhigjyin.website^
+||hwfjirlmqpkmh.site^
 ||hxrjb49hmohnp3x4ju38.rest^
 ||i21p1x77ybno6q.rest^
 ||iasparing.cyou^
@@ -1556558,91 +1556592,157 @@ browsershots.org#@#.advert_area
 ||invol.co^
 ||iodismpol.click^
 ||iotl8yipwho2r1y8.rest^
+||iqhpmdeiqlyor.website^
+||iyzoueleuybtj.site^
 ||jambosapeteca.rest^
 ||jbvfuzvjvte75x.rest^
 ||jdoqocy.com^
 ||jezjwauhqqvor.site^
 ||jinniespottagy.com^
+||jkplvvydtkgoc.site^
 ||justservingfiles.net^
+||jutteddanais.cfd^
 ||k6tqhl4zn291qoo5.rest^
 ||kenarehcetid.cyou^
 ||kgrgzw7wmpjukrk4rgwg.rest^
+||kirtlesaunas.cyou^
 ||kjyqiknhozrbv.site^
 ||ktimmewz.com^
 ||kvouzjlyrskuf.space^
+||lbexizqcpvcxn.online^
+||ldvsfrdzmxzfc.space^
+||lhsabmeebynaj.space^
 ||likenewvids.online^
 ||limbusuncipetrine.cyou^
+||lkepdknwpufkb.site^
 ||lykqxgczwxfze.website^
 ||m8kuxqtz1c31pr6w.rest^
 ||macro.adnami.io^
 ||manletlitchis.click^
 ||masklink.org^
+||mhkghwypoeafq.online^
 ||mhpy9etjz1tziwrznzmv.rest^
 ||mntzrlt.net^
+||mqpzwopwtpcwg.website^
 ||mtbvmwgp3xern3j4.rest^
 ||n5eni8hqrzv99cv3zm5xw2cpq.rest^
 ||n6g47lwci7orho.rest^
 ||nabbedhippic.com^
+||nbfcttgbrwvzb.online^
 ||nlgpbgc84e5mpv8o8o81goopqoy.rest^
 ||nope.xn--mgbkt9eckr.net^
+||nqynkyprrdjei.website^
 ||o6lgc879rvmzy9yb9u6i8hbm.rest^
+||obigcmtcsmfgu.online^
 ||observationtable.com^
+||odxxfjrnwgycb.website^
 ||ojrq.net^
+||orrhmutuhbvpb.site^
+||otidesgorals.cyou^
+||otvplm5qpngn86ctb2ct3y8mz26f.rest^
+||our94lrvcm3npex.rest^
 ||ovmg7ekv6vktn1rno9e.rest^
+||owmkaorukybqd.online^
 ||pastedict.com^
 ||pathicmerakflagons.cfd^
 ||perilastronaut.com^
 ||pfk76w8wt5fttrz9y.rest^
 ||pipsol.net^
+||plaxmtcyjqwok.space^
 ||ppauvlzcsdotc.website^
+||pqknafpvkqltd.website^
 ||precopyethiops.click^
 ||prod.untd.com^
+||provisodiaminsqueans.cyou^
 ||psychonassoil.com^
 ||q5ym7umz34k88g8j2jfvim.rest^
 ||q79ioczv2lbrzqmf5jn967kq.rest^
+||qdfjadlkvavyj.online^
 ||qdtvdmtrlrelw.space^
 ||qimqebsonbvvy.space^
+||qpjgexxdrqaix.website^
+||qsoqcacpistsr.online^
+||qwtokzmuuplst.site^
+||qyipyfkzxxgeq.site^
 ||r95i3bxj2m5jclbqb6o47nhl5c4.rest^
 ||razeebisons.com^
 ||record.moonshinepartners.com^
 ||redirectingat.com^
+||redwoodsummits.cyou^
+||rezxiyjjdrvmj.online^
+||rhzr5czp2hbcpzvv42uu.cfd^
 ||rnfm7ovygtil9qqjm.rest^
+||roayyrbecufmp.site^
 ||rpts.org^
+||rupavtwt.in^
 ||sa.entireweb.com^
 ||sabbatsslighty.cfd^
 ||schedulerationally.com^
 ||sdxelfftilhsr.online^
 ||secure.securitetotale.fr^
 ||setaesleety.rest^
+||sgxyzlbwstupj.website^
+||siltierquinoid.cfd^
+||sirexrawbonebrager.cfd^
+||sisalamerica.rest^
 ||sophomorelink.com^
+||stintidoteabedew.cfd^
 ||stvkr.com^
 ||suukmmzuizaxy.space^
+||taniaspawnerairlike.cyou^
+||tankahsaccule.click^
 ||tartstucktooarylide.cfd^
+||thirdmate.pro^
+||thtdrmrymewbv.website^
 ||tiozg2jyhbhlz949r86mnek.rest^
 ||tkytthdefsrmf.online^
 ||tpmr.com^
 ||trakaff.net^
+||trankygouty.com^
 ||ttjalmpyrnpvn.online^
 ||tvkzppw3v8xtui7kwij.cfd^
 ||tvur1yaa.xyz^
+||tysozomsepzvw.website^
 ||tzngxxrcjym1pxll.rest^
+||uniblepodgier.com^
+||unmownundeify.cfd^
 ||uoayvkhgccupw.site^
 ||utougxwvirgyq.website^
 ||uynxuywkazsnz.website^
+||vaffanyeymmjgd.com^
 ||velheyiuhvgub.space^
 ||vndviemwqblst.site^
+||vnjkuubqwodjnt.com^
+||volostspaseo.click^
+||vrbaitenoons.com^
 ||vz.7vid.net^
 ||wadzexkuhqini.online^
 ||warmupposaune.com^
 ||wnhccjyoolcfd.website^
+||wnnxtssvjhuzgw.com^
 ||wolf-327b.com^
+||wombspaceralgum.cyou^
 ||wurmaldodkin.com^
+||wwvuspfcjenax.online^
+||wxfxfvqqtudkf.online^
 ||xazafvbmicmi.com^
+||xqumhdghnptbd.online^
 ||xurmlcvqyaeco.online^
+||xzxnzrvgajoab.site^
+||ybxvbzumwrfuz.site^
+||yellow-silly.pro^
 ||yfwfjownfxzvp.site^
+||ygccrfxksytnm.online^
+||yikefolder.cyou^
 ||ywdgngjlmasbo.space^
 ||z3pjy4pj6gev1r3.rest^
+||zbzzyokljozjpb.com^
+||zedovwedvcaez.online^
+||zgittfzxbwoct.space^
 ||zgo964pmx5r5kh6f.rest^
+||zmfqflfvteynp.space^
+||zmokiwhoqwnwz.website^
+||zxktxltwfpt.com^
 ! Anti-drainer eth phishing
 ! $document blocks
 ||0i0i0i0.com^$document
@@ -1558389,6 +1558489,8 @@ browsershots.org#@#.advert_area
 ||cdn.viowrel.com^
 ! ad-shield https://github.com/uBlockOrigin/uAssets/issues/26681
 ||linenstitch.online^
+||musiciandeals.com^
+||pocketjotters.com^
 ! ad-shield https://github.com/List-KR/List-KR/pull/892
 ||07c225f3.online^$document,popup
 ||content-loader.com^$document,popup
@@ -1562861,6 +1562963,8 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||search.brave.com/api/ads/
 ||search.brave.com/serp/v1/static/serp-js/paid/
 ||search.brave.com/serp/v1/static/serp-js/shopping/
+||searchenginejournal.com/wp-content/plugins/abm-sej/includes/hello-bar/
+||searchenginejournal.com/wp-json/sscats/
 ||searchenginereports.net/theAdGMC/$image
 ||sedo.cachefly.net^$domain=~sedoparking.com
 ||segmentnext.com/LhfdY3JSwVQ8.js
@@ -1563166,8 +1563270,11 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ! *** easylist:easylist_adult/adult_specific_block.txt ***
 /agent.php?spot=$domain=justthegays.com
 /frontend_loader.js$domain=eveknows.com|hardcoreluv.com|hentairider.com|iluvtoons.com|older-mature.net|pezporn.com|pornstarsluv.com|tongabonga.com|youramateurtube.com
+/kvsads.js$domain=3sumxl.com|an4lporn.com|analpornxl.com|analry.com|analrz.com|analxl.com|asianbabez.com|asianpornxl.com|asianrz.com|asianslutz.com|b1gtits.com|b4bz.com|babe4.com|babehump.com|babejizz.com|babepump.com|babexl.com|bigassz.com|bigbigtits.com|bigbumbabes.com|bigbumfun.com|bigbuttholes.com|bigbuttz.com|bigtitbitches.com|bigtitsxl.com|boinkz.com|bondageden.com|bondageluv.com|bondagenest.com|bondagetease.com|bondagevidz.com|cammadam.com|cum-porn.com|cuminstead.com|cumintime.com|cumzie.com|desiresxl.com|desiresxxx.com|dykehq.com|ebonyden.com|ebonypeek.com|ebonyplayz.com|ebtease.com|ebvids.com|extremehoes.com|extremewhores.com|f4pz.com|fapnfuck.com|fapvana.com|fetishz.com|fukxl.com|fuqster.com|fuqstick.com|fuxbee.com|fuxgrid.com|fuxhive.com|fuxstack.com|fuxxporn.com|gogoasians.com|hard3r.com|hardhoes.com|hardwhores.com|hornynest.com|hugedickz.com|hugewangs.com|humpzy.com|japflaps.com|jappornxl.com|japrz.com|jizzpov.com|kinktsy.com|lesfix.com|lesluxe.com|lesvids.com|lustles.com|m1lfs.com|matur3.com|maturekinkys.com|maturepussies.com|maturevices.com|maturexl.com|maturexy.com|milfxl.com|momxl.com|nudzilla.com|nudzr.com|p0rnd.com|p0rntv.com|p0rnvid.com|p0rnz.com|porndreamz.com|pornfant.com|pornmdd.com|porno-cum.com|pornvio.com|povpoof.com|povpow.com|povrz.com|povxl.com|pr1cks.com|public-porno.com|publicpubic.com|publicrz.com|publicxl.com|publixxx.com|pumpjap.com|pumpmilf.com|r4wd.com|s3xd.com|s3xdolls.com|sexpester.com|shagzy.com|slutr.com|smutbee.com|smutzo.com|sxey.ai|t1tz.com|thr33some.com|threesomery.com|threesomerz.com|threesomexl.com|thrupnies.com|tr4n.com|tub3d.com|tw1nk.com|v1dz.com|w1mp.com|w4nker.com|w4nkr.com|xesxy.com|xxjap.com|xxxxcum.com
 /nozomi4.js$domain=nozomi.la
 /player-extras.$domain=ashemaletube.com|boyfriendtv.com|fetishpapa.com|pornoxo.com
+/q7s.js$domain=3sumxl.com|an4lporn.com|analpornxl.com|analry.com|analrz.com|analxl.com|asianbabez.com|asianpornxl.com|asianrz.com|asianslutz.com|b1gtits.com|b4bz.com|babe4.com|babehump.com|babejizz.com|babepump.com|babexl.com|bigassz.com|bigbigtits.com|bigbumbabes.com|bigbumfun.com|bigbuttholes.com|bigbuttz.com|bigtitbitches.com|bigtitsxl.com|boinkz.com|bondageden.com|bondageluv.com|bondagenest.com|bondagetease.com|bondagevidz.com|cammadam.com|cum-porn.com|cuminstead.com|cumintime.com|cumzie.com|desiresxl.com|desiresxxx.com|dykehq.com|ebonyden.com|ebonypeek.com|ebonyplayz.com|ebtease.com|ebvids.com|extremehoes.com|extremewhores.com|f4pz.com|fapnfuck.com|fapvana.com|fetishz.com|fukxl.com|fuqster.com|fuqstick.com|fuxbee.com|fuxgrid.com|fuxhive.com|fuxstack.com|fuxxporn.com|gogoasians.com|hard3r.com|hardhoes.com|hardwhores.com|hornynest.com|hugedickz.com|hugewangs.com|humpzy.com|japflaps.com|jappornxl.com|japrz.com|jizzpov.com|kinktsy.com|lesfix.com|lesluxe.com|lesvids.com|lustles.com|m1lfs.com|matur3.com|maturekinkys.com|maturepussies.com|maturevices.com|maturexl.com|maturexy.com|milfxl.com|momxl.com|nudzilla.com|nudzr.com|p0rnd.com|p0rntv.com|p0rnvid.com|p0rnz.com|porndreamz.com|pornfant.com|pornmdd.com|porno-cum.com|pornvio.com|povpoof.com|povpow.com|povrz.com|povxl.com|pr1cks.com|public-porno.com|publicpubic.com|publicrz.com|publicxl.com|publixxx.com|pumpjap.com|pumpmilf.com|r4wd.com|s3xd.com|s3xdolls.com|sexpester.com|shagzy.com|slutr.com|smutbee.com|smutzo.com|sxey.ai|t1tz.com|thr33some.com|threesomery.com|threesomerz.com|threesomexl.com|thrupnies.com|tr4n.com|tub3d.com|tw1nk.com|v1dz.com|w1mp.com|w4nker.com|w4nkr.com|xesxy.com|xxjap.com|xxxxcum.com
+/vast.js$domain=3sumxl.com|an4lporn.com|analpornxl.com|analry.com|analrz.com|analxl.com|asianbabez.com|asianpornxl.com|asianrz.com|asianslutz.com|b1gtits.com|b4bz.com|babe4.com|babehump.com|babejizz.com|babepump.com|babexl.com|bigassz.com|bigbigtits.com|bigbumbabes.com|bigbumfun.com|bigbuttholes.com|bigbuttz.com|bigtitbitches.com|bigtitsxl.com|boinkz.com|bondageden.com|bondageluv.com|bondagenest.com|bondagetease.com|bondagevidz.com|cammadam.com|cum-porn.com|cuminstead.com|cumintime.com|cumzie.com|desiresxl.com|desiresxxx.com|dykehq.com|ebonyden.com|ebonypeek.com|ebonyplayz.com|ebtease.com|ebvids.com|extremehoes.com|extremewhores.com|f4pz.com|fapnfuck.com|fapvana.com|fetishz.com|fukxl.com|fuqster.com|fuqstick.com|fuxbee.com|fuxgrid.com|fuxhive.com|fuxstack.com|fuxxporn.com|gogoasians.com|hard3r.com|hardhoes.com|hardwhores.com|hornynest.com|hugedickz.com|hugewangs.com|humpzy.com|japflaps.com|jappornxl.com|japrz.com|jizzpov.com|kinktsy.com|lesfix.com|lesluxe.com|lesvids.com|lustles.com|m1lfs.com|matur3.com|maturekinkys.com|maturepussies.com|maturevices.com|maturexl.com|maturexy.com|milfxl.com|momxl.com|nudzilla.com|nudzr.com|p0rnd.com|p0rntv.com|p0rnvid.com|p0rnz.com|porndreamz.com|pornfant.com|pornmdd.com|porno-cum.com|pornvio.com|povpoof.com|povpow.com|povrz.com|povxl.com|pr1cks.com|public-porno.com|publicpubic.com|publicrz.com|publicxl.com|publixxx.com|pumpjap.com|pumpmilf.com|r4wd.com|s3xd.com|s3xdolls.com|sexpester.com|shagzy.com|slutr.com|smutbee.com|smutzo.com|sxey.ai|t1tz.com|thr33some.com|threesomery.com|threesomerz.com|threesomexl.com|thrupnies.com|tr4n.com|tub3d.com|tw1nk.com|v1dz.com|w1mp.com|w4nker.com|w4nkr.com|xesxy.com|xxjap.com|xxxxcum.com
 /zv3/b/*$domain=ashemaletube.com|boyfriendtv.com|fetishpapa.com
 ://*.justthegays.com/$script,~third-party
 ||1069jp.com/js/script_
@@ -1563849,6 +1563956,8 @@ sciencealert.com###Purch_D_R_0_1
 randomwordgenerator.com###RWG_Bottom_Banner_Desktop_970px
 randomwordgenerator.com###RWG_Sidebar_Banner_Desktop_970px
 randomwordgenerator.com###RWG_Under_Video_Player
+searchenginejournal.com###SEJ_300x250_Sidebar0-parent
+searchenginejournal.com###SEJ_300x250_Sidebar4-parent
 edn.com###SideBarWrap
 soapcalc.net###SidebarLeft
 daringfireball.net###SidebarMartini
@@ -1564251,6 +1564360,7 @@ crypto.news###cn-header-placeholder
 whocallsme.com###cnt_1
 whocallsme.com###cnt_2
 whocallsme.com###cnt_btm
+whattomine.com###coinzilla_popup_wrapper
 linuxinsider.com###colorbox
 neoseeker.com###column_right_top_content
 smbc-comics.com###comicright > div[style]
@@ -1565685,6 +1565795,7 @@ pixiv.net##.ad-frame-container
 valetmag.com##.ad-full_span-container
 valetmag.com##.ad-full_span_homepage-container
 valetmag.com##.ad-full_span_section-container
+theblock.co##.ad-gam-wrapper
 mobilesyrup.com##.ad-goes-here
 wikiwand.com##.ad-header
 tmz.com##.ad-header-wrapper
@@ -1565733,6 +1565844,7 @@ ntvstream.cx##.ad-popup-overlay
 fanfox.net##.ad-reader
 wapt.com##.ad-rectangle
 mydramalist.com##.ad-removal-info
+theblock.co##.ad-reserve
 vesselfinder.com##.ad-right-m
 mangabolt.com##.ad-sandbox
 news.ssbcrack.com##.ad-script
@@ -1568321,6 +1568433,7 @@ ibtimes.co.uk##.middle-leaderboard
 spectator.com.au##.middle-promo
 coincodex.com##.middle9
 heatmap.news##.middle_leaderboard
+searchenginejournal.com##.middle_p_txt
 fruitnet.com##.midpageAdvert
 golfdigest.com##.midslot
 extremetech.com##.min-h-24
@@ -1569626,6 +1569739,7 @@ hellobanker.in##.stream-item:has(.adsbygoogle)
 coinpedia.org,elhayat-life.com##.stream-title
 open3dlab.com##.stream[style="align-items:center; justify-content:center;"]
 missav78.top##.streamer-container2
+theblock.co##.strip-ad--top
 stellar.ie##.stuck
 darko.audio##.studio_widget
 news.stv.tv##.stv-article-gam-slot
@@ -1570735,7 +1570849,7 @@ timesofindia.indiatimes.com##[onclick="stpPgtn(event)"]
 qvc.com##[onclick^="cmCreateManualLinkClickTag"]
 haxmac.cc,haxnode.net##[onclick^="window.open"]
 transfermarkt.co.uk##[referrerpolicy]
-appleinsider.com,dappradar.com,euroweeklynews.com,metro.co.uk,tld-list.com,twitch-tools.rootonline.de,videocardz.com,wccftech.com##[rel*="sponsored"]
+appleinsider.com,dappradar.com,euroweeklynews.com,metro.co.uk,streamsports99.is,tld-list.com,twitch-tools.rootonline.de,videocardz.com,wccftech.com##[rel*="sponsored"]
 warecracks.com,websiteoutlook.com##[rel="nofollow"]
 unknowncheats.me##[rel^="sponsored"]
 justjared.com##[role="banner"] {top:0 !important}
@@ -1571074,6 +1571188,7 @@ web.telegram.org##div.bubbles > div.scrollable > div.bubbles-inner > div.is-spon
 gearspace.com##div.deal__unit
 easypet.com##div.kt-inside-inner-col > div.wp-block-kadence-rowlayout
 baking-forums.com,windows10forums.com##div.message--post.message
+whattomine.com##div.mt-3.card:has([rel*="sponsored"])
 thehackernews.com##div.rocking
 tld-list.com##div.row > .text-center > .ib
 ccvaults.com##div.sidebar-slide-in.md\:block.hidden
@@ -1571589,6 +1571704,7 @@ itnewsonline.com##td[width="120"]
 greyhound-data.com##td[width="160"]
 eurometeo.com##td[width="738"]
 radiosurvivor.com##text-18
+theblock.co#?#.bg-repeat-y:has-text(SPONSORED)
 telescopius.com##tlc-ad-banner
 trademe.co.nz##tm-display-ad
 titantv.com##tr.gridRow > td > [id] > div:first-child
@@ -1571738,7 +1571854,6 @@ deliveroo.*##li[class*="_cell-full-width"]:has(h3):not(:has(a[href], [data-testi
 deliveroo.*##li[class^="HomeFeedGrid"]:has([data-testid="sponsored-tag"])
 deliveroo.*##li[class^="Slide-"]:has(div[data-testid="sponsored-tag"] > p[data-testid="label"])
 deliveroo.*##li[class^="Slide-"]:has(div[data-testid="sponsored-tag"] > p[data-testid="sponsored-tag-label"])
-instacart.*##li[data-index]:has(> div[data-item-card] pv-tag)
 leroymerlin.*##li[data-product-list-id*="sponsored"]
 walmart.*##section[data-dca-type="module"]:has(img[src^="https://i5.walmartimages.ca/dfw/8822aef6-854b/k2-_cb5cd2e8-b2ce-4ab7-b954-e86bea1e7648.v1.jpg"])
 ! :has()
@@ -1572068,8 +1572183,7 @@ x.com##[id^="urt"] > ul > li:has([target="_blank"][href*="?twclid="])
 x.com##[id^="urt"] > ul > li[data-index]:has(.x-link+button [href="#icon-more-dots-hor"])
 kayak.com##[role="button"]:has([class*="ad-marking"])
 staples.com##[role="complementary"] #observer-id-temp:has(> #SKU_FeaturedProductCarousel)
-pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*="/pin/"]))
-pinterest.com##[role="listitem"]:has([class="box_k"] + [class="box_k marginTop100_1u"]):not(:has([href*="/pin/"]))
+pinterest.com##[role="listitem"]:has(div[class="box_k"] > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*="/pin/"]))
 mail.aol.com##[role="presentation"]:has(> div[data-ad-row-id])
 kayak.com##[role="tab"]:has([class*="sponsored"])
 pixiv.net##[span="1"]:has(> div > div > div[style="display: block; width: 100%; height: 434px;"])
@@ -1572751,7 +1572865,7 @@ m.youtube.com##lazy-list > ad-slot-renderer
 youtube.com##yt-overlay-product-sticker
 youtube.com##ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)
 m.youtube.com##ytm-companion-slot[data-content-type] > ytm-companion-ad-renderer
-m.youtube.com##ytm-rich-item-renderer > ad-slot-renderer
+m.youtube.com##ytm-rich-item-renderer:has(> ad-slot-renderer)
 youtube.com##.grid.ytd-browse > #primary > .style-scope > .ytd-rich-grid-renderer > .ytd-rich-grid-renderer > .ytd-ad-slot-renderer
 youtube.com##.ytd-rich-item-renderer.style-scope > .ytd-rich-item-renderer > .ytd-ad-slot-renderer.style-scope
 youtube.com##ytd-item-section-renderer > .ytd-item-section-renderer > ytd-ad-slot-renderer.style-scope
@@ -1573848,6 +1573962,7 @@ hdtube.porn##.footer__banners
 badjojo.com##.footera
 mansurfer.com##.footerbanner
 videocelebs.net##.fp-brand
+3sumxl.com,an4lporn.com,analpornxl.com,analry.com,analrz.com,analxl.com,asianbabez.com,asianpornxl.com,asianrz.com,asianslutz.com,b1gtits.com,b4bz.com,babe4.com,babehump.com,babejizz.com,babepump.com,babexl.com,bigassz.com,bigbigtits.com,bigbumbabes.com,bigbumfun.com,bigbuttholes.com,bigbuttz.com,bigtitbitches.com,bigtitsxl.com,boinkz.com,bondageden.com,bondageluv.com,bondagenest.com,bondagetease.com,bondagevidz.com,cammadam.com,cum-porn.com,cuminstead.com,cumintime.com,cumzie.com,desiresxl.com,desiresxxx.com,dykehq.com,ebonyden.com,ebonypeek.com,ebonyplayz.com,ebtease.com,ebvids.com,extremehoes.com,extremewhores.com,f4pz.com,fapnfuck.com,fapvana.com,fetishz.com,fukxl.com,fuqster.com,fuqstick.com,fuxbee.com,fuxgrid.com,fuxhive.com,fuxstack.com,fuxxporn.com,gogoasians.com,hard3r.com,hardhoes.com,hardwhores.com,hornynest.com,hugedickz.com,hugewangs.com,humpzy.com,japflaps.com,jappornxl.com,japrz.com,jizzpov.com,kinktsy.com,lesfix.com,lesluxe.com,lesvids.com,lustles.com,m1lfs.com,matur3.com,maturekinkys.com,maturepussies.com,maturevices.com,maturexl.com,maturexy.com,milfxl.com,momxl.com,nudzilla.com,nudzr.com,p0rnd.com,p0rntv.com,p0rnvid.com,p0rnz.com,porndreamz.com,pornfant.com,pornmdd.com,porno-cum.com,pornvio.com,povpoof.com,povpow.com,povrz.com,povxl.com,pr1cks.com,public-porno.com,publicpubic.com,publicrz.com,publicxl.com,publixxx.com,pumpjap.com,pumpmilf.com,r4wd.com,s3xd.com,s3xdolls.com,sexpester.com,shagzy.com,slutr.com,smutbee.com,smutzo.com,sxey.ai,t1tz.com,thr33some.com,threesomery.com,threesomerz.com,threesomexl.com,thrupnies.com,tr4n.com,tub3d.com,tw1nk.com,v1dz.com,w1mp.com,w4nker.com,w4nkr.com,xesxy.com,xxjap.com,xxxxcum.com##.fq-natcard
 xpics.me##.frequently
 onlyporn.tube##.ft
 jizzbunker.com,jizzbunker2.com##.ftrzx1
@@ -1574591,6 +1574706,7 @@ couplesinternational.com##a[href^="https://www.redhotpie.com"]
 pornhub.com##a[href^="https://www.uviu.com"]
 momvids.com##a[href^="https://z0000g.yvmads.com/"]
 barelist.com,spankingtube.com##a[onclick]
+3sumxl.com,an4lporn.com,analpornxl.com,analry.com,analrz.com,analxl.com,asianbabez.com,asianpornxl.com,asianrz.com,asianslutz.com,b1gtits.com,b4bz.com,babe4.com,babehump.com,babejizz.com,babepump.com,babexl.com,bigassz.com,bigbigtits.com,bigbumbabes.com,bigbumfun.com,bigbuttholes.com,bigbuttz.com,bigtitbitches.com,bigtitsxl.com,boinkz.com,bondageden.com,bondageluv.com,bondagenest.com,bondagetease.com,bondagevidz.com,cammadam.com,cum-porn.com,cuminstead.com,cumintime.com,cumzie.com,desiresxl.com,desiresxxx.com,dykehq.com,ebonyden.com,ebonypeek.com,ebonyplayz.com,ebtease.com,ebvids.com,extremehoes.com,extremewhores.com,f4pz.com,fapnfuck.com,fapvana.com,fetishz.com,fukxl.com,fuqster.com,fuqstick.com,fuxbee.com,fuxgrid.com,fuxhive.com,fuxstack.com,fuxxporn.com,gogoasians.com,hard3r.com,hardhoes.com,hardwhores.com,hornynest.com,hugedickz.com,hugewangs.com,humpzy.com,japflaps.com,jappornxl.com,japrz.com,jizzpov.com,kinktsy.com,lesfix.com,lesluxe.com,lesvids.com,lustles.com,m1lfs.com,matur3.com,maturekinkys.com,maturepussies.com,maturevices.com,maturexl.com,maturexy.com,milfxl.com,momxl.com,nudzilla.com,nudzr.com,p0rnd.com,p0rntv.com,p0rnvid.com,p0rnz.com,porndreamz.com,pornfant.com,pornmdd.com,porno-cum.com,pornvio.com,povpoof.com,povpow.com,povrz.com,povxl.com,pr1cks.com,public-porno.com,publicpubic.com,publicrz.com,publicxl.com,publixxx.com,pumpjap.com,pumpmilf.com,r4wd.com,s3xd.com,s3xdolls.com,sexpester.com,shagzy.com,slutr.com,smutbee.com,smutzo.com,sxey.ai,t1tz.com,thr33some.com,threesomery.com,threesomerz.com,threesomexl.com,thrupnies.com,tr4n.com,tub3d.com,tw1nk.com,v1dz.com,w1mp.com,w4nker.com,w4nkr.com,xesxy.com,xxjap.com,xxxxcum.com##a[rel*="sponsored"]
 rule34.xxx,slixa.com##a[rel="sponsored"]
 porngames.games##a[style="color: #9d9d9d;"][target="_blank"]
 h-flash.com##a[style^="width: 320px; height: 250px"]
@@ -1576202,8 +1576318,8 @@ context.reverso.net###register-popup-bottom
 ! Source: https://ublockorigin.pages.dev/filters/filters.min.txt
 ! Title: uBlock filters
 ! Expires: 5 days
-! Last modified: Thu, 17 Dec 2026 13:09:57 +0000
-! Diff-Path: ../patches/2026.12.17.852.patch#ublock-filters
+! Last modified: Thu, 17 Dec 2026 14:53:46 +0000
+! Diff-Path: ../patches/2026.12.17.1152.patch#ublock-filters
 ! *** uAssets:filters/filters.txt ***
 *_ad_$media,domain=youtube.com,3p
 ! @@||youtube.com/get_video_info?*timedtext_editor$xhr,1p
@@ -1592886,13 +1593002,12 @@ chip.de##.avast-box
 chip.de##.ae-banner
 chip.de##.Hor-0
 chip.de##.RUC-DownloadButton-Wrap:has(> span:has-text(/^ANZEIGE$/))
-chip.de##.Grid-Wrapper > div:not([id], [class]):has(> div > a[href^="https://www.chip.de/ratgeber/software/"] > span > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
-chip.de##div:not([id], [class]):has(> a[href^="https://www.chip.de/news/auto-fahrrad/"]:only-child > span > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
-chip.de##div:not([id], [class]):has(> a[href^="https://www.chip.de/news/auto-fahrrad/"]:only-child > span > span > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
+chip.de##div:not([id], [class]):has(> div:only-child > a[href^="https://www.chip.de/"]:only-child > span:only-child > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
+chip.de##div:not([id], [class]):has(> a[href^="https://www.chip.de/"]:only-child > span:only-child > span:only-child  > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
 ! restore speed (the anti adblock script causing lag spikes)
-www.chip.de##^script:has-text(/\(\'[a-zA-Z]+\'\, [0-9]{3}\)\]\) \{/)
+www.chip.de##^script:has-text(/\(\'\w{4,13}\'\, \d{3}\)\]/)
 www.chip.de##^script:has-text(/\"\,\"clickp\"\:\"[0-9]{1,2}\"/)
-www.chip.de##+js(rmnt, script, /\(\'[a-zA-Z]+\'\, [0-9]{3}\)\]\) \{/)
+www.chip.de##+js(rmnt, script, /\(\'\w{4\,13}\'\, \d{3}\)\]/)
 www.chip.de##+js(rmnt, script, /\"\,\"clickp\"\:\"[0-9]{1\,2}\"/)
 ||nah-versorger.de^$3p
 ||stopundstart.de^$3p
@@ -1592902,6 +1593017,8 @@ www.chip.de##+js(rmnt, script, /\"\,\"clickp\"\:\"[0-9]{1\,2}\"/)
 ||free.webcompanion.com/*/*partner=*&campaign=$popup,doc
 ||free.webcompanion.com/*/*campaign=*&partner=$popup,doc
 ||bdu.bitdriverupdater.com/*&utm_source=$popup,doc
+||opera.com/de/partner/chipde?utm_source=chipde$popup,doc
+||avast.com/de-de/*&utm_source=chipde$popup,doc
 praxistipps.chip.de##div[data-bc-data-trackvars]
 chip.de##:root:style(--topbanner-height-min:unset!important;--topbanner-height-max:unset!important;)
 praxistipps.chip.de,praxistipps.focus.de,netmoms.de###G32:style(grid-template-rows: unset!important;)
@@ -1601442,7 +1601559,7 @@ procyclingstats.com##.desktop-ad
 ! Source: https://ublockorigin.github.io/uAssetsCDN/filters/annoyances.min.txt
 ! Title: uBlock filters – Annoyances
 ! Last modified: Wed, 16 Dec 2026 21:51:00 +0000
-! Diff-Path: ../patches/2026.12.17.852.patch#ublock-annoyances
+! Diff-Path: ../patches/2026.12.17.1152.patch#ublock-annoyances
 ! *** uAssets:filters/annoyances.txt ***
 ! *** filters/annoyances-others.txt ***
 ! =========================== START: Anti copy, right-click, devtools, text select etc. =================================
@@ -1638033,6 +1638150,7 @@ hintaseuranta.fi##+js(trusted-set-cookie, cookieyes-consent, 'consent:yes,action
 
 ! Source: https://ublockorigin.github.io/uAssetsCDN/thirdparties/easylist-newsletters.txt
 ! Title: EasyList – Newsletter Notices
+! Last modified: Thu, 17 Dec 2026 10:34:52 +0000
 ! Expires: 7 days (update frequency)
 !--------------------------General blocking rules-----------------------------!
 ! *** easylist:fanboy-addon/fanboy_newsletter_general_block.txt ***
@@ -2742139,8 +2742257,8 @@ winaero.com##.widget:has([href="/fix-classic-issues-performance/"])
 
 ! Source: https://cdn.jsdelivr.net/gh/uBlockOrigin/uAssetsCDN@main/filters/quick-fixes.min.txt
 ! Title: uBlock filters – Quick fixes
-! Last modified: Wed, 16 Dec 2026 19:33:53 +0000
-! Diff-Path: ../patches/2026.12.16.1392.patch#ublock-quick-fixes
+! Last modified: Thu, 17 Dec 2026 04:07:28 +0000
+! Diff-Path: ../patches/2026.12.17.552.patch#ublock-quick-fixes
 ! *** uAssets:filters/quick-fixes.txt ***
 ! aternos anti adb
 @@||hb.vntsm.com/v4/live/vms/sites/aternos.org/index.js$script,domain=aternos.org
@@ -2742585,7 +2742703,7 @@ linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(acs, atob, /__|aHR/
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="admediacore.com"]
 intercelestial.com,pahe.plus##^script:has-text(/window\.__(?:s[a-z0-9]*|p[0-9]+)=/)
-intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|decodeURIComponent|getAttribute|innerHTML\;|parentNode|removeChild|insertBefore|TextDecoder|Int8Array|\(window\)|contact-form-|isFinite|getResponseHeader|atob|while|charCodeAt|stylesheet|firstChild|ABCDEF|charAt|fromCharCode|\>\>|Math\.floor|break/)
+intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|decodeURIComponent|getAttribute|innerHTML\;|parentNode|removeChild|insertBefore|TextDecoder|Int8Array|\(window\)|contact-form-|isFinite|getResponseHeader|atob|while|charCodeAt|stylesheet|firstChild|ABCDEF|charAt|fromCharCode|\>\>|Math\.floor|break|\~\-y/)
 intercelestial.com,pahe.plus##+js(rmnt, script, /[a-zA-Z0-9]{500}/)
 intercelestial.com,pahe.plus##^meta[name]
 intercelestial.com,pahe.plus##^style:has-text(/[a-zA-Z0-9\.]{500,}/)
@@ -2742624,6 +2742742,9 @@ intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la#
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > *:has(> [role="alertdialog"])
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > *:has(> [role="alertdialog"])
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html iframe:not([src^="https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/"][sandbox][style="border: medium; overflow: hidden; width: 300px; height: 65px; max-width: 100%;"]:not([srcdoc], [referrerpolicy]), [src^="https://newassets.hcaptcha.com/captcha/v"][title]:not([srcdoc], [referrerpolicy]))
+clksz.com##:matches-path(/\w{8}/) body > div[id="td-outer-wrap"]:first-child > div[class="td-header-wrap td-header-style-6 "]:first-child > div:first-child + div[class="container"] > div[class="row"]:first-child > div[class="col-md-10 col-md-offset-1"] > div[class="box-main"]:first-child > .row > #link-view:others()
+clksz.com##:matches-path(/\w{8}/) body > div[id="td-outer-wrap"] > div[class="td-header-style-6 "]:first-child > div:first-child + div[class="container"] > div[class="row"]:only-child > div[class="col-md-10 col-md-offset-1"]:only-child > div[class="box-main"]:first-child:others()
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##*:only-child > style:first-child + style + div[style*="position"]
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.setAttribute, /^[Ss][Rr][Cc][Dd][Oo][Cc]$/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.appendChild, /^ov$/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.insertBefore, /^ov$/, abort)
@@ -2742639,15 +2742760,26 @@ intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la#
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, HTMLElement.prototype.showPopover, undefined, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, HTMLElement.prototype.togglePopover, /^/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :is(dialog, [popover], object, embed)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(aost, Object.prototype.stage, /./)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.adoptNode, /^/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.write, /[Ss][Hh][Aa][Dd][Oo][Ww][Rr][Oo][Oo][Tt]/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.writeln, /[Ss][Hh][Aa][Dd][Oo][Ww][Rr][Oo][Oo][Tt]/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.insertBefore, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.replaceChild, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.replaceWith, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.replaceChildren, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :is(div, section, article, aside)[class]:not([id])[style^="position:"][style*="z-index:"]
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body[style*="overflow: hidden"] > :is(div, section, article, aside)[class]:not([id]):last-child
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html:style(overflow: auto !important)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body:style(overflow: auto !important)
 @@.js$xhr,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
-$script,1p,replace=/function\s*\(\s*\)\s*\{\s*(.{1,10})?\s*\(function\s*\(\s*\)\s*\{\s*var/function(){return;(function(){return; var/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
+$script,1p,replace=/function.{2,20}'use strict\'/function(){return; 'use strict'/s,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
 
 ! Source: https://ublockorigin.pages.dev/filters/unbreak.min.txt
 ! Title: uBlock filters – Unbreak
 ! Last modified: Tue, 15 Dec 2026 07:12:39 +0000
-! Diff-Path: ../patches/2026.12.17.852.patch#ublock-unbreak
+! Diff-Path: ../patches/2026.12.17.1152.patch#ublock-unbreak
 ! *** uAssets:filters/unbreak.txt ***
 ! START: Removeparam/Bounce/Click trackings
 ! password reset link broken on coindesk.com
